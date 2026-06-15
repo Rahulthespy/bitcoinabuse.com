@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIFA World Cup 2026 Live Dashboard</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f4f4f4; color: #333; }
+        h1, h2 { color: #1a3c7e; text-align: center; }
+        table { width: 100%; border-collapse: collapse; margin: 15px 0; background: white; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: center; }
+        th { background: #1a3c7e; color: white; }
+        .group { margin-bottom: 30px; }
+        .highlight { background: #e6f0ff; padding: 10px; border-radius: 5px; }
+        button { padding: 10px 20px; background: #1a3c7e; color: white; border: none; cursor: pointer; display: block; margin: 20px auto; }
+        button:hover { background: #2a5db0; }
+    </style>
+</head>
+<body>
+    <h1>🏆 FIFA World Cup 2026 Dashboard</h1>
+    <p style="text-align:center;">Updated: June 15, 2026 (Early Group Stage) • <button onclick="refreshDashboard()">🔄 Refresh for Latest Scores</button></p>
+
+    <div class="highlight">
+        <h2>Today's Matches (June 15, 2026)</h2>
+        <ul>
+            <li><strong>Spain vs Cabo Verde</strong> (Group H, ~12:00 ET) - Atlanta</li>
+            <li><strong>Belgium vs Egypt</strong> (Group G, ~15:00 ET) - Seattle</li>
+            <li><strong>Saudi Arabia vs Uruguay</strong> (Group H, ~18:00 ET) - Miami</li>
+            <li><strong>Iran vs New Zealand</strong> (Group G, ~21:00 ET) - Los Angeles</li>
+        </ul>
+        <p><em>Check FIFA.com or your preferred app for live updates during matches.</em></p>
+    </div>
+
+    <h2>Current Group Standings</h2>
+
+    <!-- Group A -->
+    <div class="group">
+        <h3>Group A: Mexico, South Korea, Czechia, South Africa</h3>
+        <table>
+            <tr><th>Pos</th><th>Team</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GF</th><th>GA</th><th>GD</th><th>Pts</th></tr>
+            <tr><td>1</td><td>Mexico</td><td>1</td><td>1</td><td>0</td><td>0</td><td>2</td><td>0</td><td>+2</td><td>3</td></tr>
+            <tr><td>2</td><td>South Korea</td><td>1</td><td>1</td><td>0</td><td>0</td><td>2</td><td>1</td><td>+1</td><td>3</td></tr>
+            <tr><td>3</td><td>Czechia</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>2</td><td>-1</td><td>0</td></tr>
+            <tr><td>4</td><td>South Africa</td><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td><td>2</td><td>-2</td><td>0</td></tr>
+        </table>
+    </div>
+
+    <!-- Group B -->
+    <div class="group">
+        <h3>Group B (All level after draws)</h3>
+        <table>
+            <tr><th>Pos</th><th>Team</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GF</th><th>GA</th><th>GD</th><th>Pts</th></tr>
+            <tr><td>1-4</td><td>Canada / Switzerland / Qatar / Bosnia &amp; Herz.</td><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td></tr>
+        </table>
+    </div>
+
+    <!-- Group C -->
+    <div class="group">
+        <h3>Group C</h3>
+        <table>
+            <tr><th>Pos</th><th>Team</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GF</th><th>GA</th><th>GD</th><th>Pts</th></tr>
+            <tr><td>1</td><td>Scotland</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td><td>+1</td><td>3</td></tr>
+            <tr><td>2-3</td><td>Brazil / Morocco</td><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td></tr>
+            <tr><td>4</td><td>Haiti</td><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>-1</td><td>0</td></tr>
+        </table>
+    </div>
+
+    <!-- Group D -->
+    <div class="group">
+        <h3>Group D</h3>
+        <table>
+            <tr><th>Pos</th><th>Team</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GF</th><th>GA</th><th>GD</th><th>Pts</th></tr>
+            <tr><td>1</td><td>USA</td><td>1</td><td>1</td><td>0</td><td>0</td><td>4</td><td>1</td><td>+3</td><td>3</td></tr>
+            <tr><td>2</td><td>Australia</td><td>1</td><td>1</td><td>0</td><td>0</td><td>2</td><td>0</td><td>+2</td><td>3</td></tr>
+            <tr><td>3</td><td>Türkiye</td><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td><td>2</td><td>-2</td><td>0</td></tr>
+            <tr><td>4</td><td>Paraguay</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>4</td><td>-3</td><td>0</td></tr>
+        </table>
+    </div>
+
+    <div class="highlight">
+        <h2>Tournament Highlights</h2>
+        <ul>
+            <li>Biggest wins: Germany 7-1 Curaçao, Sweden 5-1 Tunisia, USA 4-1 Paraguay.</li>
+            <li>Co-hosts off to strong starts (Mexico, USA).</li>
+            <li>Top 2 per group + 8 best 3rd-placed advance to Round of 32.</li>
+        </ul>
+    </div>
+
+    <script>
+        function refreshDashboard() {
+            alert("Dashboard refreshed! (In a real app this would pull live data. For now, re-open the file daily or ask me for updates.)");
+        }
+    </script>
+    <p style="text-align:center; margin-top:40px;">Source: FIFA, ESPN, etc. Data as of June 15. Ask Grok daily for full updates!</p>
+</body>
+</html>
